@@ -231,7 +231,7 @@ java -version
 
 У Windows замість `./gradlew` можна використовувати `gradlew.bat`.
 
-Тестовий клас містить **41 модульний тест**, які перевіряють:
+Тестовий клас містить **42 модульний тест**, які перевіряють:
 
 - пошук першої транзакції, яка строго перевищує заданий поріг;
 - повернення `Optional.empty()` за відсутності результату;
@@ -261,7 +261,7 @@ build/reports/tests/test/index.html
 
 **Скриншот результатів JUnit 5:**
 
-<img width="1253" height="590" alt="image" src="https://github.com/user-attachments/assets/4abc208b-71ca-4236-b0f0-1f2fe0e82bf0" />
+<img width="1278" height="696" alt="image" src="https://github.com/user-attachments/assets/0f1396db-7d52-4c8a-a327-35492ed44da1" />
 
 ## Покриття коду
 
@@ -283,7 +283,7 @@ build/reports/jacoco/test/html/index.html
 
 **Скриншот звіту JaCoCo:**
 
-<img width="1075" height="206" alt="image" src="https://github.com/user-attachments/assets/344ca5f7-20df-4610-b9fb-fa42220e957e" />
+<img width="1076" height="227" alt="image" src="https://github.com/user-attachments/assets/84218c1d-dbc4-48a3-b169-16ac106ef623" />
 
 ## Технології
 
