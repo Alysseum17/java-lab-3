@@ -412,4 +412,17 @@ class TransactionStreamAnalyzerTest {
         assertFalse(gatherer.integrator().integrate(state, tx(2, "2"), rejecting));
         assertEquals(1, pushed.get());
     }
+
+    @Test
+    @Timeout(2)
+    void findsFirstMatchInParallelInfiniteStream() {
+        Stream<Transaction> infinite = Stream.iterate(1, n -> n + 1)
+                .parallel()
+                .map(n -> tx(n, String.valueOf(n * 10)));
+
+        assertEquals(Optional.of(tx(4, "40")),
+                analyzer.findFirstHighValueTransaction(
+                        infinite, new BigDecimal("30")));
+    }
+
 }

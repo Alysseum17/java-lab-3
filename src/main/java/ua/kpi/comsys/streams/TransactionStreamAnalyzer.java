@@ -15,8 +15,9 @@ public class TransactionStreamAnalyzer {
         requireNonNull(stream, "stream");
         requireNonNull(threshold, "threshold");
 
-        return stream.dropWhile(transaction -> transaction.amount().compareTo(threshold) <= 0)
-                .findFirst();
+        return stream.sequential()
+        .dropWhile(transaction -> transaction.amount().compareTo(threshold) <= 0)
+        .findFirst();
     }
 
     public List<Transaction> takeTransactionsUntilBudgetExceeded(
